@@ -1,6 +1,6 @@
 # QMK + SRGB Support - [reddit post found here](https://www.reddit.com/r/SignalRGB/comments/1gg4s1z/qmk_support_madness_partnerships_were_willing_to/) #
 
-![SRGBmods QMK Builds,100%](https://srgbmods.net/img/srgbmods-qmk.png)
+![SRGBmods QMK Builds,100%](https://raw.githubusercontent.com/SRGBmods/QMK-Images/9615b9313679a990dc3942bac6978487690a4130/images/srgbmods-qmk.png)
 
 ### Wish to partner with SignalRGB and have QMK source to contribute? ###
 We're happy to help, please either create an ([**Issue**](https://github.com/SRGBmods/QMK-Binaries/issues)), or reach out on our [**Discord**](https://discord.gg/signalrgb).
